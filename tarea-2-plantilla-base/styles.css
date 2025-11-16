@@ -1,0 +1,68 @@
+:root {
+    --font-body: "Inter", sans-serif;
+    --font-heading: "Poppins", sans-serif; 
+    background-color: aliceblue;
+}
+header {
+text-align: center;
+background: linear-gradient(to right,#425ceb, #3B11A7);
+color: white;
+}
+img {
+    border-radius: 30px;
+}
+main {
+    max-width: 50%;
+    margin: 2rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+#acerca {
+    text-align: center left;
+    background-color: white;
+    border: 3px solid #3B11A7 ;
+    border-radius: 12px; 
+}
+#habilidades {
+    text-align: center left;
+    background-color: white;
+    border: 3px solid #3B11A7 ;
+    border-radius: 12px; 
+}
+#educacion {
+    text-align: center left;
+    background-color: white;
+    border: 3px solid #3B11A7 ;
+    border-radius: 12px; 
+}
+#contacto {
+    text-align: center left;
+    background-color: white;
+    border: 3px solid #3B11A7 ;
+    border-radius: 12px; 
+}
+h2 {
+    color:  #454bf5;
+    border-bottom: 2px solid #d0ccf3
+}
+#habilidades ul li:first-child {
+    font-weight: bold;
+}
+#educacion ol li:nth-child(3) {
+    color: #8567ce;
+}
+#contacto a {
+    color: #454bf5;
+    text-decoration: none;
+}
+#contacto ul li:first-child {
+  font-weight: bold;
+}
+footer {
+    text-align: center;
+    color: white;
+    background: #3B11A7;
+    width: 100%; height: 100%;
+}
